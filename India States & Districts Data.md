@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/JJhAzJjZdySrOiEJv">
+<a href="https://share.google/Qo3fnTO2G1rEV1ran">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_DATA-FF9933?style=for-the-badge&logo=download&logoColor=white&labelColor=CC6E1A" alt="Download Data" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/JJhAzJjZdySrOiEJv">
+<a href="https://share.google/Qo3fnTO2G1rEV1ran">
   <img src="https://img.shields.io/badge/📚_API_DOCS-138808?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0B5A05" alt="API Docs" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/JJhAzJjZdySrOiEJv">
+<a href="https://share.google/Qo3fnTO2G1rEV1ran">
   <img src="https://img.shields.io/badge/🧪_LIVE_DEMO-000080?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=00004D" alt="Live Demo" height="45"/>
 </a>
 
@@ -143,13 +143,13 @@ Found an error? Missing a district? Want to contribute a translation?
 
 <div align="center">
 
-<a href="https://share.google/JJhAzJjZdySrOiEJv">
+<a href="https://share.google/Qo3fnTO2G1rEV1ran">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/JJhAzJjZdySrOiEJv">
+<a href="https://share.google/Qo3fnTO2G1rEV1ran">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-FF9933?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/JJhAzJjZdySrOiEJv">
+<a href="https://share.google/Qo3fnTO2G1rEV1ran">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-138808?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
 
